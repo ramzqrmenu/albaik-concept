@@ -50,13 +50,28 @@ header{position:absolute;z-index:9;inset:0 0 auto;display:flex;align-items:cente
 .old b{font-size:clamp(130px,27vw,420px);line-height:.8;color:var(--yel)}.old p{font-size:clamp(22px,2.6vw,36px);line-height:1.45;font-weight:600;max-width:24ch}
 .end{background:var(--yel);color:var(--dk);text-align:center;padding:clamp(80px,10vw,150px) max(4vw,20px) 34px}.end h2{font-size:clamp(54px,11vw,170px);margin-bottom:36px}.row{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}.end .btn{background:var(--red);color:#fff;box-shadow:0 7px 0 #7c0a12}.end .btn.w{background:#fff;color:var(--dk);box-shadow:0 7px 0 #c28a00}.end small{display:block;margin-top:80px;font-size:14px}
 @media(max-width:760px){.bur{width:min(54vw,44svh)}.lab{font-size:15px;gap:5px;white-space:normal;width:20vw}.lab.r{left:calc(100% + 3px)}.lab.l{right:calc(100% + 3px)}.lab::before{width:12px;flex:none}.old{grid-template-columns:1fr}.big{font-size:34vw}[lang=en] .big{font-size:29vw}}
+
+.bro{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;background:#7d0a10}.bro img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.bro::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#4a0508e6)}.bro div{position:relative;z-index:2;padding:40vh max(4vw,20px) clamp(50px,7vw,100px);display:grid;grid-template-columns:1fr 1fr;gap:10px 5vw;align-items:end}.bro h2{font-size:clamp(70px,14vw,230px)}.bro p{font-size:clamp(20px,2.2vw,32px);font-weight:600;line-height:1.5;max-width:26ch}
+.dip{--c:#fff3d6;background:var(--c);color:var(--dk);transition:background .7s;padding:clamp(80px,10vw,150px) max(4vw,20px);text-align:center;overflow:hidden}.dip h2{font-size:clamp(50px,9vw,140px)}
+.bowls{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,2.6vw,44px);max-width:1200px;margin:clamp(190px,21vw,280px) auto 0;position:relative}
+.bowls button{position:relative;font-weight:800;font-size:clamp(16px,2vw,28px);line-height:1.2}.bowls i{display:block;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 30%,#fff8,transparent 34%),var(--s);box-shadow:inset 0 0 0 clamp(7px,1vw,14px) #fff,inset 0 10px 34px #0003,0 16px 0 #0000001f;margin-bottom:22px;transition:transform .35s cubic-bezier(.3,1.7,.5,1)}.bowls button:active i{transform:scale(.94)}.bowls .on i{transform:translateY(8px)}
+.nug{position:absolute;width:clamp(96px,17%,190px);left:0;top:0;z-index:3;pointer-events:none;filter:drop-shadow(0 22px 12px #4a050840)}
+.fish{display:grid;grid-template-columns:1fr 1fr;background:#0a6f8f}.fish>div{padding:clamp(60px,7vw,110px) max(4vw,20px);display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:min(92svh,820px)}.fish>div:last-child{background:var(--yel);color:var(--dk)}.fish h2{font-size:clamp(48px,7vw,112px)}.fish img{width:min(100%,560px);margin:auto;filter:drop-shadow(0 26px 20px #0004)}.fish b{font-size:clamp(24px,2.5vw,38px)}
+.all{background:var(--cr);color:var(--dk);padding:0 max(4vw,20px) clamp(80px,10vw,150px)}.all ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}.all li{font-weight:800;font-size:clamp(20px,3.1vw,48px);line-height:1.2;padding:10px clamp(16px,1.8vw,28px) 12px;border-radius:18px;background:#fff;transition:background .15s,color .15s,transform .3s cubic-bezier(.3,1.7,.5,1)}.all li:hover{background:var(--red);color:#fff;transform:rotate(-2deg) scale(1.04)}
+.jed{position:relative;height:100svh;min-height:560px;overflow:hidden}.jed img{width:100%;height:100%;object-fit:cover;object-position:70% 50%}.jed h2{position:absolute;inset:clamp(50px,9vh,100px) max(4vw,20px) auto;font-size:clamp(54px,10vw,170px);text-shadow:0 4px 40px #4a050866}
+@media(min-width:761px){.old b{font-size:clamp(130px,23vw,400px)}}@media(max-width:760px){.bro div,.fish{grid-template-columns:1fr}.bowls{grid-template-columns:1fr 1fr;gap:34px 22px;margin-top:150px}.bowls i{width:82%;margin-inline:auto}.nug{width:104px}.fish>div{min-height:0}}
 </style></head><body>
 <header><a class="wm" href="#top" data-t="wm"></a><button class="lang"></button></header>
 <section class="show" id="top"><div class="pin"><div class="sun"></div><h1 class="big"><span data-t="h1"></span></h1><div class="bur" aria-hidden="true"></div><div class="sub"><a class="btn w" href="#menu" data-t="menuB"></a></div></div></section>
 <main>
 <button class="crunch"><img src="brands/albaik/site/crunch.webp" alt="" loading="lazy" draggable="false"><b data-t="cr"></b></button>
+<section class="bro"><img src="brands/albaik/site/fry.webp" alt="" loading="lazy"><div><h2 class="rv" data-t="b"></h2><p data-t="bd"></p></div></section>
+<section class="dip"><h2 data-t="d"></h2><div class="bowls"><img class="nug" src="brands/albaik/site/nuggets.webp" alt=""></div></section>
 <section class="menu" id="menu"><h2 class="rv" data-t="mh"></h2><div class="rail" tabindex="0" data-a="mh"></div></section>
+<section class="all"><ul></ul></section>
+<section class="fish"><div><h2 data-t="f1"></h2><img src="brands/albaik/site/shrimp.webp" alt="" loading="lazy"><b data-t="f1d"></b></div><div><h2 data-t="f2"></h2><img src="brands/albaik/site/fish.webp" alt="" loading="lazy"><b data-t="f2d"></b></div></section>
 <section class="old"><b class="rv">1974</b><p class="rv" data-t="old"></p></section>
+<section class="jed"><img src="brands/albaik/site/sea.webp" alt="" loading="lazy"><h2 class="rv" data-t="j"></h2></section>
 </main>
 <footer class="end"><h2 class="rv" data-t="end"></h2><div class="row"><a class="btn" href="https://www.albaik.com/menu" target="_blank" rel="noopener" data-t="full"></a><a class="btn w" href="tel:8002442245"><span data-t="cs"></span>&nbsp;<bdi>800 244 2245</bdi></a></div><small data-t="note"></small></footer>
 <script>const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -70,7 +85,7 @@ const tt=a=>a[lang==='ar'?0:1];
 function boot(){$$('.lang').forEach(e=>e.onclick=()=>{setLang(lang==='ar'?'en':'ar');history.replaceState(0,'',lang==='en'?'?lang=en':location.pathname)});setLang(lang);
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});$$('.rv').forEach(e=>io.observe(e))}
 
-const T={wm:['البيك','ALBAIK'],h1:['قرمش','Crunch'],menuB:['وش تاكل اليوم؟','What are you having?'],cr:['اضغط واسمع','Tap to hear it'],mh:['اختر طلبك','Pick your meal'],
+const T={b:["بروست", "Broast"],bd:["دجاج يُقلى تحت الضغط، فيطلع مقرمش من برّا وعصيره باقي جوّا.", "Chicken fried under pressure, so the crust turns crisp and the juice stays in."],d:["غمّس", "Dip it"],f1:["من البحر", "From the sea"],f1d:["وجبة الجمبري الجامبو", "Jumbo shrimp meal"],f2:["للي ما يبي دجاج", "Not in the mood for chicken?"],f2d:["برجر فيليه سمك", "Fish fillet burger"],j:["العشا على البحر.", "Dinner by the sea."],wm:['البيك','ALBAIK'],h1:['قرمش','Crunch'],menuB:['وش تاكل اليوم؟','What are you having?'],cr:['اضغط واسمع','Tap to hear it'],mh:['اختر طلبك','Pick your meal'],
 old:['بدأ البيك في جدة، وكان أول من قدّم البروست في السعودية.','ALBAIK started in Jeddah and was the first to bring broast to Saudi Arabia.'],end:['جوعان؟','Hungry?'],full:['المنيو كاملًا','Full menu'],cs:['خدمة العملاء','Customer care'],note:['تصميم تجريبي غير رسمي، ولا علاقة له بشركة البيك. الصور مولّدة بالذكاء الاصطناعي.','Unofficial concept design, not affiliated with ALBAIK. Images are AI-generated.']};
 const L=[['خبز بالسمسم','Sesame bun'],['مخلل','Pickles'],['الصلصة','Sauce'],['فيليه دجاج','Chicken fillet'],['خبز محمّص','Toasted bun']];
 const EX=[0,.439,.715,.994,1.35],AS=[.4,.655,.69,.775,.87],LY=[.17,.09,.08,.12,.12];
@@ -91,5 +106,14 @@ let ac;function crunch(e){const b=$('.crunch');b.classList.remove('hit');void b.
 $('.crunch').onclick=crunch;
 const M=[['broast',['دجاج البيك','ALBAIK chicken']],['double',['دبل بيك','Double BAIK']],['nuggets',['دجاج مسحب','Chicken nuggets']],['bigbaik',['بيج بيك','Big BAIK']],['corn',['كوب الذرة','Corn in a cup']],['garlic',['صلصة الثوم','Garlic sauce']]];
 $('.rail').innerHTML=M.map(m=>`<div class="it"><img src="brands/albaik/site/${m[0]}.webp" alt="" loading="lazy"><b></b></div>`).join('');onLang.push(()=>$$('.it b').forEach((b,i)=>b.textContent=tt(M[i][1])));
+const SA=[['#fffaf0','#fff3d6',['صلصة الثوم','Garlic sauce']],['#f29a77','#ffd3bf',['صلصة الكوكتيل','Cocktail sauce']],['#e8a23c','#ffe0a3',['صلصة المسحب','Nugget sauce']],['#dcc39a','#efe0c3',['صلصة طحينة','Tahini sauce']]];
+$('.bowls').insertAdjacentHTML('beforeend',SA.map(s=>`<button style="--s:${s[0]}"><i></i><span></span></button>`).join(''));const nug=$('.nug');let nx=0,ny=0;
+function dip(k,go){const b=$$('.bowls button')[k],i=$('i',b),W=nug.offsetWidth,H=nug.offsetHeight||W*.8,x=i.offsetLeft+b.offsetLeft+i.offsetWidth/2-W/2,y=b.offsetTop-H*.92;$('.dip').style.setProperty('--c',SA[k][1]);$$('.bowls button').forEach((e,j)=>e.classList.toggle('on',j===k));const T1=`translate(${x}px,${y}px)`,D1=`translate(${x}px,${b.offsetTop+i.offsetHeight/2-H*.72}px) rotate(-14deg)`;
+ nug.style.transform=T1;if(go&&!CALM)nug.animate([{transform:`translate(${nx}px,${ny}px)`},{transform:T1,offset:.35},{transform:D1,offset:.55},{transform:D1,offset:.7},{transform:T1}],{duration:1150,easing:'ease-in-out'});nx=x;ny=y}
+$$('.bowls button').forEach((b,k)=>b.onclick=()=>dip(k,true));let dk=0;addEventListener('resize',()=>dip(0));nug.onload=()=>dip(0);
+onLang.push(()=>{$$('.bowls span').forEach((e,i)=>e.textContent=tt(SA[i][2]));requestAnimationFrame(()=>dip(0))});
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();setTimeout(()=>dip(1,true),500)}},{threshold:.6}).observe($('.bowls'));
+const AL=[['برجر فيليه دجاج','Chicken fillet burger'],['كرسبي بيك فيليه','Crispy BAIK fillet'],['باربكيو بيك','Barbecue BAIK'],['صاج دي لايت','Saj D-lite'],['سوبر ساندويتش جمبري','Super shrimp sandwich'],['فلافل البيك','ALBAIK falafel'],['بطاطس مع صلصة الثوم','Fries with garlic sauce'],['حمّص','Hummus'],['سلطة ملفوف','Coleslaw'],['معمول البيك','ALBAIK maamoul'],['آيس كريم','Ice cream']];onLang.push(()=>$('.all ul').innerHTML=AL.map(a=>`<li>${tt(a)}</li>`).join(''));
+M.push(['gfries',['بطاطس مع صلصة الثوم','Fries with garlic sauce']],['hummus',['حمّص وسلطة ملفوف','Hummus and coleslaw']]);$('.rail').innerHTML=M.map(m=>`<div class="it"><img src="brands/albaik/site/${m[0]}.webp" alt="" loading="lazy"><b></b></div>`).join('');
 boot();draw();document.fonts.ready.then(draw);
 </script></body></html>
