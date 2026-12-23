@@ -64,13 +64,37 @@ header{position:absolute;z-index:9;inset:0 0 auto;display:flex;align-items:cente
 .wm{display:block;line-height:0}.wm img,.flg img{display:block;height:62px;width:auto;max-width:none}@media(min-width:900px){.wm img{height:84px}}.flg{margin-top:clamp(64px,8vw,110px)}.end .flg img{height:84px;margin-inline:auto}.flg+small{margin-top:26px!important}[lang=en] .ar,[lang=ar] .en{display:none!important}
 @media(min-width:761px){.big{font-size:clamp(110px,23vw,370px)!important;padding-top:clamp(130px,19svh,190px)!important}}.big{padding-top:clamp(112px,17svh,160px)!important}.end{background:#cf3437!important;color:#fff}.end h2{color:#fff!important}.end .btn:not(.w){background:#ffc416;color:#631b02}.end small{color:#fff}
 .pin{background:radial-gradient(120% 90% at 50% 30%,#cf3437 45%,#e8792c 78%,#f7ad28)}
+
+.hero{height:560vh;position:relative}
+.hero .wt{position:absolute;inset:0;text-align:center;font-weight:800;line-height:.95;white-space:nowrap;padding-top:clamp(112px,17svh,160px);font-size:31vw;color:#fff;will-change:transform,opacity}
+.hero .w2{color:var(--dk);font-size:min(19vw,26svh);padding-top:clamp(116px,17svh,170px);opacity:0}
+@media(max-aspect-ratio:1/1){.hero .wt{padding-top:19svh}.hero .w2{font-size:21.5vw}.hero .w3{font-size:18.5vw;padding-top:20svh}}
+.stg{--u:min(90vw,74svh);position:absolute;left:50%;top:61%;width:0;height:0}
+@media(max-aspect-ratio:1/1){.stg{--u:94vw}}
+.stg>*{position:absolute;left:calc(var(--w)*var(--u)/-2);width:calc(var(--w)*var(--u));will-change:transform}
+.stg img{max-width:none}.stg .sh{filter:drop-shadow(0 22px 16px #631b024d)}
+.dp{--w:1;height:calc(var(--u)*1.4);clip-path:inset(-300vh -100vw 0)}.dp img{position:absolute;left:0;top:0;will-change:transform}
+.rg{--w:.44;height:calc(var(--u)*.075);border-radius:50%;background:radial-gradient(closest-side,#f6f4e8 55%,#f1efe200);opacity:0}
+.fl{position:absolute;inset:0;pointer-events:none}.fl img{position:absolute;top:0;will-change:transform;filter:drop-shadow(0 18px 14px #631b0240)}
+@media(min-width:761px){.hero .w1{font-size:clamp(150px,29vw,470px);padding-top:clamp(96px,13svh,130px)}}
+.show{height:300vh}.crunch img{object-position:66% 50%}.it:first-child img{object-position:50% 100%}
+.ten{background:var(--cr);color:var(--dk);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:4vw;padding:clamp(80px,10vw,150px) max(4vw,20px)}.ten h2{font-size:clamp(54px,6.6vw,112px);color:var(--red)}.ten p{font-size:clamp(20px,2.1vw,32px);font-weight:600;line-height:1.5;margin-top:22px;max-width:22ch}.ten img{width:100%;filter:drop-shadow(0 26px 22px #631b0238)}
+.nug{width:clamp(74px,11%,128px)}
+@media(max-width:760px){.ten{grid-template-columns:1fr;gap:34px}.nug{width:74px}.bowls{row-gap:92px}}
 </style></head><body>
 <header><a class="wm" href="#top" data-a="wm"><img src="brands/albaik/site/logo-ar.webp" alt="" class="ar"><img src="brands/albaik/site/logo-en.webp" alt="" class="en"></a></header>
-<section class="show" id="top"><div class="pin"><div class="sun"></div><h1 class="big"><span data-t="h1"></span></h1><div class="bur" aria-hidden="true"></div><div class="sub"><a class="btn w" href="#menu" data-t="menuB"></a></div></div></section>
+<section class="hero" id="top"><div class="pin"><div class="sun hs"></div><div class="fl" aria-hidden="true"></div>
+<h1 class="wt w1" data-t="w1"></h1><p class="wt w2" data-t="w2"></p><p class="wt w2 w3" data-t="w3"></p><p class="wt w2" data-t="w4"></p>
+<div class="stg" aria-hidden="true"><img class="sh tl" style="--w:.5814" src="brands/albaik/site/mu-tl.webp" alt=""><img class="sh tr" style="--w:.565" src="brands/albaik/site/mu-tr.webp" alt=""><img class="sh wh" style="--w:1" src="brands/albaik/site/mu-whole.webp" alt="" fetchpriority="high">
+<img class="sh bo" style="--w:.92" src="brands/albaik/site/mu-garlic.webp" alt=""><div class="dp"><img class="d1" src="brands/albaik/site/mu-p4.webp" alt=""><img class="d2" src="brands/albaik/site/mu-dipped.webp" alt=""></div><i class="rg"></i>
+<img class="sh me" style="--w:1.22" src="brands/albaik/site/mu-meal.webp" alt=""></div>
+<div class="sub"><a class="btn w" href="#menu" data-t="menuB"></a></div></div></section>
 <main>
-<button class="crunch"><img src="brands/albaik/site/crunch.webp" alt="" loading="lazy" draggable="false"><b data-t="cr"></b></button>
+<button class="crunch"><img src="brands/albaik/site/crunch-mu.webp" alt="" loading="lazy" draggable="false"><b data-t="cr"></b></button>
+<section class="dip"><h2 data-t="d"></h2><div class="bowls"><img class="nug" src="brands/albaik/site/mu-p6.webp" alt=""></div></section>
+<section class="ten"><img class="rv" src="brands/albaik/site/mu-meal.webp" alt="" loading="lazy"><div><h2 class="rv" data-t="t10"></h2><p data-t="t10d"></p></div></section>
 <section class="bro"><img src="brands/albaik/site/fry.webp" alt="" loading="lazy"><div><h2 class="rv" data-t="b"></h2><p data-t="bd"></p></div></section>
-<section class="dip"><h2 data-t="d"></h2><div class="bowls"><img class="nug" src="brands/albaik/site/nuggets.webp" alt=""></div></section>
+<section class="show"><div class="pin"><div class="sun"></div><h2 class="big"><span data-t="h1"></span></h2><div class="bur" aria-hidden="true"></div></div></section>
 <section class="menu" id="menu"><h2 class="rv" data-t="mh"></h2><div class="rail" tabindex="0" data-a="mh"></div></section>
 <section class="all"><ul></ul></section>
 <section class="fish"><div><h2 data-t="f1"></h2><img src="brands/albaik/site/shrimp.webp" alt="" loading="lazy"><b data-t="f1d"></b></div><div><h2 data-t="f2"></h2><img src="brands/albaik/site/fish.webp" alt="" loading="lazy"><b data-t="f2d"></b></div></section>
@@ -89,28 +113,28 @@ const tt=a=>a[lang==='ar'?0:1];
 function boot(){setLang(lang);
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});$$('.rv').forEach(e=>io.observe(e))}
 
-const T={b:["بروست"],bd:["دجاج يُقلى تحت الضغط، فيطلع مقرمش من برّا وعصيره باقي جوّا."],d:["غمّس"],f1:["من البحر"],f1d:["وجبة الجمبري الجامبو"],f2:["للي ما يبي دجاج"],f2d:["برجر فيليه سمك"],j:["العشا على البحر."],wm:['البيك'],h1:['قرمش'],menuB:['وش تاكل اليوم؟'],cr:['اضغط واسمع'],mh:['اختر طلبك'],
+const T={b:["بروست"],bd:["دجاج يُقلى تحت الضغط، فيطلع مقرمش من برّا وعصيره باقي جوّا."],d:["غمّس"],f1:["من البحر"],f1d:["وجبة الجمبري الجامبو"],f2:["للي ما يبي دجاج"],f2d:["برجر فيليه سمك"],j:["العشا على البحر."],wm:['البيك'],h1:['برجر'],w1:['مسحب'],w2:['بدون عظم'],w3:['صلصة الثوم'],w4:['١٠ قطع'],t10:['وجبة دجاج مسحب'],t10d:['عشر قطع مقرمشة، ومعها بطاطس وخبز وصلصة.'],menuB:['وش تاكل اليوم؟'],cr:['اضغط واسمع'],mh:['اختر طلبك'],
 old:['بدأ البيك في جدة، وكان أول من قدّم البروست في السعودية.'],end:['جوعان؟'],full:['المنيو كاملًا'],cs:['خدمة العملاء'],note:['تصميم تجريبي غير رسمي، ولا علاقة له بشركة البيك. الصور مولّدة بالذكاء الاصطناعي.']};
 const L=[['خبز بالسمسم','Sesame bun'],['مخلل','Pickles'],['الصلصة','Sauce'],['فيليه دجاج','Chicken fillet'],['خبز محمّص','Toasted bun']];
 const EX=[0,.439,.715,.994,1.35],AS=[.4,.655,.69,.775,.87],LY=[.17,.09,.08,.12,.12];
 const bur=$('.bur');[...L.keys()].reverse().forEach(i=>{const m=new Image;m.src=`brands/albaik/site/l${i+1}.webp`;m.alt='';bur.append(m);m._i=i});
 L.forEach((l,i)=>{const d=document.createElement('div');d.className='lab '+(i%2?'l':'r');bur.append(d)});
 onLang.push(()=>$$('.lab').forEach((d,i)=>d.textContent=tt(L[i])));
-const show=$('.show'),sun=$('.sun'),big=$('.big span'),ease=t=>t<0?0:t>1?1:t*t*(3-2*t),back=t=>t<=0?0:t>=1?1:1+2.2*Math.pow(t-1,3)+1.2*Math.pow(t-1,2);
+const show=$('.show'),sun=$('.show .sun'),big=$('.big span'),ease=t=>t<0?0:t>1?1:t*t*(3-2*t),back=t=>t<=0?0:t>=1?1:1+2.2*Math.pow(t-1,3)+1.2*Math.pow(t-1,2);
 let tick=0;function draw(){tick=0;const r=show.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
  const o=ease((p-.06)/.34),c=back((p-.68)/.24),k=o*(1-c),W=bur.clientWidth;
  $$('img',bur).forEach(m=>{const i=m._i,y=AS[i]+(EX[i]-AS[i])*k;m.style.transform=`translateY(${y*W}px) rotate(${[(-5),3,-2,2,-1][i]*k*(1-k)*4}deg)`});
  $$('.lab').forEach((d,i)=>{const a=ease((k-.6)/.35);d.style.opacity=a;d.style.top=(EX[i]+LY[i])*W+'px';d.style.transform=`translateX(${(i%2?-1:1)*(1-a)*40}px)`});
- {const q=$('.sub');q.style.opacity=1-k*1.6;q.style.pointerEvents=k>.4?'none':''}sun.style.transform=`scale(${.36+k*1.1})`;big.style.transform=`translateY(${-k*60}vh)`;}
+ sun.style.transform=`scale(${.36+k*1.1})`;big.style.transform=`translateY(${-k*60}vh)`;}
 addEventListener('scroll',()=>{tick||=requestAnimationFrame(draw)},{passive:true});addEventListener('resize',draw);
 let ac;function crunch(e){const b=$('.crunch');b.classList.remove('hit');void b.offsetWidth;b.classList.add('hit');
  try{ac||=new(window.AudioContext||webkitAudioContext)();ac.resume();const n=ac.currentTime+.01;for(let i=0;i<15;i++){const len=.012+Math.random()*.045,bf=ac.createBuffer(1,ac.sampleRate*len|0,ac.sampleRate),d=bf.getChannelData(0);for(let j=0;j<d.length;j++)d[j]=(Math.random()*2-1)*Math.pow(1-j/d.length,3);const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=bf;f.type='bandpass';f.frequency.value=1400+Math.random()*4200;f.Q.value=.9;g.gain.value=(i<4?1:.6)*(1-i/19);s.connect(f).connect(g).connect(ac.destination);s.start(n+i*.014+Math.random()*.02)}}catch{}
  if(e.isTrusted)navigator.vibrate?.([18,22,12]);if(CALM)return;const r=b.getBoundingClientRect(),x=e.clientX||innerWidth/2,y=e.clientY||r.top+r.height/2;
  for(let i=0;i<22;i++){const c=document.createElement('i'),s=6+Math.random()*16;c.className='crumb';c.style.cssText=`left:${x}px;top:${y}px;width:${s}px;height:${s*.8}px;background:${['#d98324','#f0a93b','#b86315'][i%3]}`;document.body.append(c);const a=Math.random()*6.28,v=90+Math.random()*240;c.animate([{transform:'none'},{transform:`translate(${Math.cos(a)*v}px,${Math.sin(a)*v-90}px) rotate(${v}deg)`,offset:.45},{transform:`translate(${Math.cos(a)*v*1.3}px,${Math.sin(a)*v+420}px) rotate(${v*3}deg)`,opacity:0}],{duration:900+Math.random()*400,easing:'cubic-bezier(.2,.6,.5,1)'}).onfinish=()=>c.remove()}}
 $('.crunch').onclick=crunch;
-const M=[['broast',['دجاج البيك','ALBAIK chicken']],['double',['دبل بيك','Double BAIK']],['nuggets',['دجاج مسحب','Chicken nuggets']],['bigbaik',['بيج بيك','Big BAIK']],['corn',['كوب الذرة','Corn in a cup']],['garlic',['صلصة الثوم','Garlic sauce']]];
+const M=[['mu-meal',['دجاج مسحب','Chicken nuggets']],['broast',['دجاج البيك','ALBAIK chicken']],['double',['دبل بيك','Double BAIK']],['bigbaik',['بيج بيك','Big BAIK']],['corn',['كوب الذرة','Corn in a cup']],['mu-garlic',['صلصة الثوم','Garlic sauce']]];
 $('.rail').innerHTML=M.map(m=>`<div class="it"><img src="brands/albaik/site/${m[0]}.webp" alt="" loading="lazy"><b></b></div>`).join('');onLang.push(()=>$$('.it b').forEach((b,i)=>b.textContent=tt(M[i][1])));
-const SA=[['#fffaf0','#fff3d6',['صلصة الثوم','Garlic sauce']],['#f29a77','#ffd3bf',['صلصة الكوكتيل','Cocktail sauce']],['#e8a23c','#ffe0a3',['صلصة المسحب','Nugget sauce']],['#dcc39a','#efe0c3',['صلصة طحينة','Tahini sauce']]];
+const SA=[['#fffaf0','#fff3d6',['صلصة الثوم','Garlic sauce']],['#f29a77','#ffd3bf',['صلصة الكوكتيل','Cocktail sauce']],['#c22a1c','#ffcdb8',['صلصة المسحب','Nugget sauce']],['#dcc39a','#efe0c3',['صلصة طحينة','Tahini sauce']]];
 $('.bowls').insertAdjacentHTML('beforeend',SA.map(s=>`<button style="--s:${s[0]}"><i></i><span></span></button>`).join(''));const nug=$('.nug');let nx=0,ny=0;
 function dip(k,go){const b=$$('.bowls button')[k],i=$('i',b),W=nug.offsetWidth,H=nug.offsetHeight||W*.8,x=i.offsetLeft+b.offsetLeft+i.offsetWidth/2-W/2,y=b.offsetTop-H*.92;$('.dip').style.setProperty('--c',SA[k][1]);$$('.bowls button').forEach((e,j)=>e.classList.toggle('on',j===k));const T1=`translate(${x}px,${y}px)`,D1=`translate(${x}px,${b.offsetTop+i.offsetHeight/2-H*.72}px) rotate(-14deg)`;
  nug.style.transform=T1;if(go&&!CALM)nug.animate([{transform:`translate(${nx}px,${ny}px)`},{transform:T1,offset:.35},{transform:D1,offset:.55},{transform:D1,offset:.7},{transform:T1}],{duration:1150,easing:'ease-in-out'});nx=x;ny=y}
@@ -119,5 +143,33 @@ onLang.push(()=>{$$('.bowls span').forEach((e,i)=>e.textContent=tt(SA[i][2]));re
 new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();setTimeout(()=>dip(1,true),500)}},{threshold:.6}).observe($('.bowls'));
 const AL=[['برجر فيليه دجاج','Chicken fillet burger'],['كرسبي بيك فيليه','Crispy BAIK fillet'],['باربكيو بيك','Barbecue BAIK'],['صاج دي لايت','Saj D-lite'],['سوبر ساندويتش جمبري','Super shrimp sandwich'],['فلافل البيك','ALBAIK falafel'],['بطاطس مع صلصة الثوم','Fries with garlic sauce'],['حمّص','Hummus'],['سلطة ملفوف','Coleslaw'],['معمول البيك','ALBAIK maamoul'],['آيس كريم','Ice cream']];onLang.push(()=>$('.all ul').innerHTML=AL.map(a=>`<li>${tt(a)}</li>`).join(''));
 M.push(['gfries',['بطاطس مع صلصة الثوم','Fries with garlic sauce']],['hummus',['حمّص وسلطة ملفوف','Hummus and coleslaw']]);$('.rail').innerHTML=M.map(m=>`<div class="it"><img src="brands/albaik/site/${m[0]}.webp" alt="" loading="lazy"><b></b></div>`).join('');
-boot();draw();document.fonts.ready.then(draw);
+const hero=$('.hero'),S1=a=>$('.hero '+a),wh=S1('.wh'),tl=S1('.tl'),tr=S1('.tr'),bo=S1('.bo'),dp=S1('.dp'),d1=S1('.d1'),d2=S1('.d2'),me=S1('.me'),rg=S1('.rg'),hs=S1('.hs'),wd=$$('.hero .wt'),hsub=S1('.sub'),seg=(p,a,b)=>ease((p-a)/(b-a)),lin=(p,a,b)=>Math.min(1,Math.max(0,(p-a)/(b-a)));
+const FL=[[2,6,16,1.5,-20,1],[3,88,24,1.9,18,.9],[6,3,64,1.3,14,.85],[1,86,72,1.6,-12,1.05],[5,16,96,2.1,30,.8],[2,72,104,1.8,-26,.8],[3,-3,132,1.4,-14,1],[4,91,138,2,16,.9],[6,60,-14,1.2,40,.7],[5,30,-10,1.1,-24,.7]];
+$('.fl').innerHTML=FL.map(f=>`<img src="brands/albaik/site/mu-p${f[0]}.webp" alt="" style="left:${f[1]}%;width:${f[5]*(f[0]==6?.62:1)*13}vmax">`).join('');const fl=$$('.fl img');
+let ht=0,intro=CALM?1:0;
+function hdraw(){ht=0;const r=hero.getBoundingClientRect(),H=innerHeight,V=innerWidth,p=Math.min(1,Math.max(0,-r.top/(r.height-H)));if(r.bottom<-50)return;
+ const port=V<H,U=port?V*.94:Math.min(V*.9,H*.74),pull=seg(p,.05,.3),out=seg(p,.32,.42),y0=-.21*U;
+ /* القطعة تنسحب */
+ const j=lin(p,.045,.075),dx=pull*(port?.06:.3)*U,dy=pull*(port?.27:.02)*U,L=-.2093*U-dx-out*V*.9,R=.2175*U+dx+out*V*.9;
+ wh.style.opacity=1-j;wh.style.transform=`translateY(${y0-(1-intro)*H}px) rotate(${(1-intro)*-24-3*(1-j)}deg)`;
+ tl.style.opacity=tr.style.opacity=p>.044?1:0;
+ tl.style.transform=`translate(${L}px,${y0-dy}px) rotate(${-pull*9-3*(1-j)}deg)`;tr.style.transform=`translate(${R}px,${y0+dy*(port?1.1:1)}px) rotate(${pull*9-3*(1-j)}deg)`;
+ /* صلصة الثوم */
+ const bu=back((p-.325)/.12),bd=seg(p,.69,.77),bh=.92*U*642/823,by=(port?-.16:-.2)*U+(1-bu)*H+bd*H,surf=by+bh*.44,dh=1.4*U;
+ bo.style.transform=`translateY(${by}px)`;dp.style.transform=`translateY(${surf-dh}px)`;
+ const dn=seg(p,.47,.57),up=seg(p,.585,.69),s2=p>.578,w1=.5*U,h1=w1*.795,w2=.66*U,h2=w2*d2.naturalHeight/(d2.naturalWidth||1);
+ d1.style.width=w1+'px';d2.style.width=w2+'px';d1.style.opacity=s2||p<.465?0:1;d2.style.opacity=s2?1:0;
+ d1.style.transform=`translate(${.5*U-w1*.42}px,${dh-h1*.62-(1-dn)*(H+U)}px) rotate(${-14+(1-dn)*30}deg)`;
+ d2.style.transform=`translate(${.5*U-w2*.42}px,${dh-h2*.46-up*.3*U-bd*H*2.3}px) rotate(${-12+up*4}deg)`;
+ rg.style.transform=`translate(${-.03*U}px,${surf-.05*U}px)`;rg.style.opacity=Math.min(seg(p,.55,.575),1-seg(p,.6,.64));
+ /* الوجبة */
+ const mu=back((p-.705)/.14);me.style.transform=`translateY(${-.3*U+(1-mu)*H*1.1}px) rotate(${(1-mu)*8}deg) scale(${port?.8:.88})`;
+ const wv=[1-seg(p,.05,.13),Math.min(seg(p,.13,.2),1-seg(p,.31,.37)),Math.min(seg(p,.355,.42),1-seg(p,.69,.735)),seg(p,.725,.8)];
+ wd.forEach((e,i)=>{const c=[.05,.265,.58,2][i];e.style.opacity=wv[i];e.style.transform=`translateY(${(1-wv[i])*(p>c?-1:1)*(i?14:40)}vh)`});
+ hs.style.transform=`scale(${.36+seg(p,.06,.26)*1.3})`;
+ const q=Math.max(1-seg(p,.02,.07),seg(p,.9,.97));hsub.style.opacity=q;hsub.style.pointerEvents=q<.4?'none':'';
+ fl.forEach((e,i)=>{const f=FL[i];e.style.transform=`translateY(${(f[2]/100-p*f[3]*.95-(1-intro)*.8)*H}px) rotate(${f[4]+p*f[3]*90*(i%2?-1:1)}deg)`})}
+addEventListener('scroll',()=>{ht||=requestAnimationFrame(hdraw)},{passive:true});addEventListener('resize',hdraw);d2.onload=hdraw;
+if(!CALM){const t0=performance.now(),st=n=>{const t=Math.min(1,Math.max(0,(n-t0)/1000));intro=back(t);hdraw();if(t<1)requestAnimationFrame(st)};requestAnimationFrame(st);setTimeout(()=>{if(intro!==1){intro=1;hdraw()}},1500)}
+boot();hdraw();draw();document.fonts.ready.then(draw);
 </script></body></html>
